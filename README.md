@@ -87,4 +87,7 @@ TP8DPBO/
 
 Berikut adalah rekaman demonstrasi alur CRUD untuk entitas **Lecturers** dan **Courses**:
 
-<video src="Dokumentasi/demo.mp4" controls="controls" style="max-width: 100%;"></video>
+
+
+https://github.com/user-attachments/assets/b473fdb3-27e3-4818-a583-3fc52585dd58
+
